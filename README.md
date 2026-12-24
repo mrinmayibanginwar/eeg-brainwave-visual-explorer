@@ -35,7 +35,7 @@ Download `emotions.csv` from Kaggle and place it at `data/emotions.csv` (raw dat
 ## Links
 Report: [Visual Data Exploration Report](https://docs.google.com/document/d/1D_e6oHISpB0f9Pm36s_iDGCyDmrYhLzTyRbM3S4JRig/edit?usp=sharing)  
 
-Video: [YouTube Showcase]<YouTube link>
+Video: [YouTube Showcase](https://youtu.be/KM9_MpG8_f4)
 
 ## AI and collaboration disclosure
 Gemini assisted with assignment breakdown, selecting an interdisciplinary psychology/EEG dataset, debugging the Windows OneDrive PermissionError, interpreting Precision@10 results, and drafting the report outline.
